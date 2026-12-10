@@ -1,8 +1,6 @@
-2D 3DS games  
-in simple C++
-
-[Getting started](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#start)[Examples](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#examples)[Cool things you can do](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#cool)[App](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#app)[Buttons, stick and touch](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#input)[Gyroscope](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#gyro)[Colors and shapes](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#draw)[Text and fonts](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#text)[Sprites](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#sprites)[Camera and scrolling](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#camera)[Clock and timers](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#clock)[Saving your game](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#save)[Sound](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#sound)[Message files](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#mess)[Limits and troubleshooting](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#limits)[The making of lib3DS](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#story)[My notes](chrome-extension://kcbaglhfgbkjdnpeokaamjjkddempipm/offscreen/offscreen.html#notes)
-
+### lib3DS
+Make simple 2D games for the 3DS
+in sFML-style C++
 ## Getting started
 
 This tutorial takes you from nothing installed to a lib3DS program running in an emulator or on a console. Allow about half an hour.
