@@ -1,6 +1,6 @@
 ### lib3DS
 Make simple 2D games for the 3DS
-in sFML-style C++
+in SFML-style C++
 ## Getting started
 
 This tutorial takes you from nothing installed to a lib3DS program running in an emulator or on a console. Allow about half an hour.
