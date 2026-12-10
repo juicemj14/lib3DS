@@ -85,20 +85,6 @@ myimage.png
 | Image or sound not found at run time | Run `romfs_check.cpp`. It shows whether RomFS is mounted and lists the files inside `romfs:/` and `romfs:/gfx`. |
 | Files you added are ignored | Check the extension (a hidden `.txt` is common) and that they are in the folder listed above, then rebuild. |
 
-### Included demos
-
-| `main.cpp` | Circle, stick, gyro, touch, sound, font. |
-|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `touch_demo.cpp` | Touch readout, drawing, a button and a draggable box. |
-| `clock_save_demo.cpp` | Date and time, stopwatch, countdown and a saved score. |
-| `puzzle_demo.cpp` | Block Pop: a drag-and-drop puzzle game. Connect 6 or more blocks to pop them. Uses a recolored block image, a custom font, sounds, music and a saved best score. |
-| `gcf_demo.cpp` | GCF calculator with a touch keypad. |
-| `scroll_demo.cpp` | An image scrolling from the top screen to the bottom. |
-| `romfs_check.cpp` | Diagnostic for RomFS and file placement. |
-| `mess_editor.py` | Editor for `.mess` dialogue files. |
-
-Use one demo at a time: `source/` can only contain one file with `main()`.
-
 ## Examples
 
 Each example is a complete program: copy it into `source/main.cpp` and run `make`. They have been checked against the library headers; try them on your console or emulator.
